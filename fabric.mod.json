@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tasktrigger",
+  "version": "${version}",
+  "name": "Task Trigger",
+  "description": "Server-side /task fail and /task succeed commands with player-specific block triggers.",
+  "authors": ["LuckyRNG"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.luckyrng.tasktrigger.TaskTriggerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
